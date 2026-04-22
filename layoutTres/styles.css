@@ -1,0 +1,402 @@
+/* ===========================
+   RESET E CONFIGURAÇÕES GERAIS
+   =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   HEADER / NAVBAR
+   =========================== */
+.header {
+    background-color: #0d1117;
+    border-bottom: 1px solid #30363d;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 40px;
+}
+
+/* Logo */
+.logo {
+    background-color: #1c2128;
+    border: 2px solid #30363d;
+    padding: 10px 14px;
+    border-radius: 6px;
+    color: white;
+    font-weight: 900;
+    font-size: 24px;
+    min-width: 50px;
+    text-align: center;
+}
+
+/* Menu de Navegação */
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    align-items: center;
+}
+
+.menu-dropdown {
+    position: relative;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: #c9d1d9;
+    font-size: 14px;
+    border: 1px solid #30363d;
+    padding: 8px 12px;
+    background-color: #0d1117;
+    border-radius: 6px;
+    transition: all 0.2s;
+    display: inline-block;
+}
+
+.menu-item:hover {
+    background-color: #1c2128;
+    border-color: #58a6ff;
+    color: #58a6ff;
+}
+
+/* Botões Direita */
+.nav-buttons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.btn-search {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-search:hover {
+    background-color: #1c2128;
+    border-color: #58a6ff;
+}
+
+.btn-entrar {
+    text-decoration: none;
+    color: #c9d1d9;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 16px;
+    background-color: transparent;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.btn-entrar:hover {
+    border-color: #58a6ff;
+    background-color: #0d1117;
+    color: #58a6ff;
+}
+
+.btn-criar {
+    background-color: transparent;
+    color: #c9d1d9;
+    border: 1px solid #58a6ff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-criar:hover {
+    background-color: #1c2128;
+    border-color: #79c0ff;
+    color: #79c0ff;
+}
+
+/* ===========================
+   CONTEÚDO PRINCIPAL
+   =========================== */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 73px);
+    padding: 80px 40px;
+    position: relative;
+}
+
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    max-width: 900px;
+    text-align: center;
+}
+
+/* Título */
+.title-section {
+    background-color: #161b22;
+    border: 2px solid #30363d;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.title-section h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    color: #fff;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Descrição */
+.description-section {
+    background-color: #0d1117;
+    border: 2px dashed #30363d;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 800px;
+}
+
+.description-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #8b949e;
+    margin: 0;
+}
+
+/* Formulário e Botões */
+.form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    max-width: 900px;
+    background-color: #161b22;
+    border: 2px solid #30363d;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.email-input-wrapper {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+}
+
+.email-input {
+    flex: 1;
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    padding: 12px 16px;
+    border-radius: 6px;
+    color: #c9d1d9;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.email-input::placeholder {
+    color: #6e7681;
+}
+
+.email-input:focus {
+    outline: none;
+    border-color: #58a6ff;
+    box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.1);
+}
+
+.btn-subscribe {
+    background-color: #238636;
+    color: white;
+    border: 1px solid #2ea043;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    min-width: 200px;
+}
+
+.btn-subscribe:hover {
+    background-color: #2ea043;
+    border-color: #3fb950;
+    transform: translateY(-2px);
+}
+
+.btn-copilot {
+    background-color: transparent;
+    color: #c9d1d9;
+    border: 1px solid #6e7681;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.btn-copilot:hover {
+    background-color: #0d1117;
+    border-color: #79c0ff;
+    color: #79c0ff;
+    transform: translateY(-2px);
+}
+
+/* Botão Scroll Up */
+.scroll-up-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background-color: #1c2128;
+    color: #c9d1d9;
+    border: 1px solid #30363d;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scroll-up-btn:hover {
+    background-color: #30363d;
+    border-color: #58a6ff;
+    color: #58a6ff;
+    transform: translateY(-4px);
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+@media (max-width: 1024px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .title-section h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .nav-buttons {
+        order: 4;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .btn-entrar,
+    .btn-search,
+    .btn-criar {
+        flex: 1;
+    }
+
+    .title-section h1 {
+        font-size: 28px;
+    }
+
+    .description-section p {
+        font-size: 14px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .email-input-wrapper {
+        flex-direction: column;
+    }
+
+    .btn-subscribe {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .main-content {
+        padding: 40px 15px;
+    }
+
+    .scroll-up-btn {
+        bottom: 20px;
+        right: 20px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title-section h1 {
+        font-size: 20px;
+    }
+
+    .title-section {
+        padding: 20px;
+    }
+
+    .menu-item {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .description-section {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,390 @@
+/* ===========================
+   RESET E CONFIGURAÇÕES GERAIS
+   =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #141414;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ===========================
+   CONTEÚDO PRINCIPAL
+   =========================== */
+.main-content {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ===========================
+   SEÇÃO "EM ALTA"
+   =========================== */
+.trending-section {
+    margin-bottom: 60px;
+}
+
+.section-header {
+    background-color: #1a1a1a;
+    border: 2px solid #333;
+    padding: 20px 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.section-header h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+}
+
+/* Carrossel */
+.carousel-container {
+    position: relative;
+    width: 100%;
+    background-color: #0a0a0a;
+    border: 2px solid #333;
+    border-radius: 8px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.carousel {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    padding: 10px 0;
+}
+
+.carousel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel::-webkit-scrollbar-track {
+    background: #1a1a1a;
+    border-radius: 4px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+
+.carousel::-webkit-scrollbar-thumb:hover {
+    background: #777;
+}
+
+.carousel-item {
+    flex-shrink: 0;
+    width: 200px;
+    height: 300px;
+    scroll-snap-align: start;
+}
+
+.movie-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #222;
+    border: 2px solid #444;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.movie-card:hover {
+    border-color: #666;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 0, 0, 0.3);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder-image {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #2a2a2a 0%, #3a3a3a 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #888;
+    border: 1px dashed #555;
+}
+
+/* Números dos filmes */
+.movie-number {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-size: 48px;
+    font-weight: 900;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    z-index: 10;
+}
+
+/* Botões de Navegação */
+.carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    border: 2px solid #555;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 28px;
+    cursor: pointer;
+    transition: all 0.3s;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-nav:hover {
+    background-color: rgba(0, 0, 0, 0.9);
+    border-color: #fff;
+}
+
+.carousel-nav.prev {
+    left: 10px;
+}
+
+.carousel-nav.next {
+    right: 10px;
+}
+
+/* ===========================
+   SEÇÃO "MAIS MOTIVOS"
+   =========================== */
+.features-section {
+    margin-top: 60px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Feature Cards */
+.feature-card {
+    background: linear-gradient(135deg, #2a1a35 0%, #1a2a3a 100%);
+    border: 2px solid #444;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px;
+    transition: all 0.3s;
+}
+
+.feature-card:hover {
+    border-color: #666;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(255, 0, 0, 0.2);
+}
+
+.card-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #aaa;
+    line-height: 1.6;
+}
+
+/* Ícones dos Cards */
+.card-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 120px;
+    border: 2px dashed #555;
+    border-radius: 8px;
+    background-color: #0a0a0a;
+}
+
+.icon-placeholder {
+    font-size: 60px;
+    text-align: center;
+}
+
+.tv-icon {
+    border-color: #e84747;
+    background-color: rgba(232, 71, 71, 0.1);
+}
+
+.download-icon {
+    border-color: #e84747;
+    background-color: rgba(232, 71, 71, 0.1);
+}
+
+.location-icon {
+    border-color: #e84747;
+    background-color: rgba(232, 71, 71, 0.1);
+}
+
+.kids-icon {
+    border-color: #e84747;
+    background-color: rgba(232, 71, 71, 0.1);
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+@media (max-width: 1024px) {
+    .carousel-item {
+        width: 160px;
+        height: 240px;
+    }
+
+    .movie-number {
+        font-size: 36px;
+    }
+
+    .carousel-nav {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px 15px;
+    }
+
+    .carousel-item {
+        width: 140px;
+        height: 210px;
+    }
+
+    .movie-number {
+        font-size: 28px;
+    }
+
+    .carousel-nav {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .carousel-nav.prev {
+        left: 5px;
+    }
+
+    .carousel-nav.next {
+        right: 5px;
+    }
+
+    .section-header {
+        padding: 15px 20px;
+    }
+
+    .section-header h2 {
+        font-size: 20px;
+    }
+
+    .feature-card {
+        padding: 20px;
+        min-height: 250px;
+    }
+
+    .card-content h3 {
+        font-size: 18px;
+    }
+
+    .card-content p {
+        font-size: 13px;
+    }
+
+    .card-icon {
+        height: 100px;
+    }
+
+    .icon-placeholder {
+        font-size: 40px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .carousel-item {
+        width: 120px;
+        height: 180px;
+    }
+
+    .movie-number {
+        font-size: 20px;
+        bottom: 5px;
+        left: 5px;
+    }
+
+    .section-header h2 {
+        font-size: 18px;
+    }
+
+    .feature-card {
+        padding: 15px;
+        min-height: 220px;
+    }
+
+    .card-content h3 {
+        font-size: 16px;
+    }
+
+    .card-content p {
+        font-size: 12px;
+    }
+
+    .icon-placeholder {
+        font-size: 32px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
